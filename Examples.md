@@ -1,6 +1,6 @@
 # Examples Index
 
-Every example in `jbocc/examples/` has its own wiki page (**106** total).
+Every example in `jbocc/examples/` has its own wiki page (**107** total).
 
 ## Language & Feature Examples
 
@@ -24,6 +24,7 @@ Every example in `jbocc/examples/` has its own wiki page (**106** total).
 | [struct](Example-struct) | Named structs with dotted names (`stura .name ... fanmo stura`) and typed fields |
 | [methods](Example-methods) | Type methods (`pe <type>`) and calls (`gasnu .m(...) fi <obj>`) with `sevzi` and `vasru` inheritance |
 | [package](Example-package) | Package namespaces (`girzu`), global reset (`girzu .`), and imports (`pilno`) |
+| [types](Example-types) | v0.6.0 arena-backed `.lerfu` string struct, resizing methods, and first-class structs |
 
 ## Hardware & Peripheral Demos
 

@@ -38,6 +38,7 @@
 - [struct](Example-struct)
 - [methods](Example-methods)
 - [package](Example-package)
+- [types](Example-types)
 
 ### Hardware Demos
 

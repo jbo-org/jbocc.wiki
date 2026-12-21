@@ -19,8 +19,26 @@ Defined in `include/types.h` and `src/types.c`:
 | `f32` | `float` | Single-precision float (cast via `(float)in`) |
 | `f64` | `double`, `namcu`, `number`, `numbers` | Double-precision float |
 | `jetnu` | `bool`, `bools`, `boolean`, `booleans` | Boolean (`> 0` is true) |
-| `lerfu` | `string`, `strings`, `text` | String |
+| `lerfu` | `string`, `strings`, `text` | *(v0.6.0)* Predefined struct `.lerfu` backed by a compile-time arena pointer (`ptr`, `len`, `cap`). Bare scalar `lerfu` is rejected in `stura` fields. |
 | `noda` | `void`, `none` | Void / no return value |
+
+> **v0.6.0 Redesign:** Only numbers (`i8..i64`, `u8..u64`, `f32`, `f64`/`namcu`, plus `u8`-backed `jetnu`) are primitives. Strings are represented by the **predefined struct `.lerfu`** (`ptr: u64`, `len: u64`, `cap: u64`), backed by a compile-time managed memory arena (`src/arena.c`, base address `0x10000`). See [Example-types](Example-types).
+
+## Resizing Methods on Sized Types *(v0.6.0)*
+
+Every sized type (`.lerfu` strings and `cnino liste` arrays) exposes bolted-on arena resizing methods callable via `gasnu ... fi <obj>`:
+
+| Method | Kind | Behavior |
+|---|---|---|
+| `.grow(delta)` / `.jmina(delta)` | Incremental | Add/subtract `delta` elements/bytes from `len` (clamped at `0`). |
+| `.resize(new_len)` / `.zmadu(new_len)` | Bulk length | Set `len` directly to `new_len`, reallocating arena capacity as needed. |
+| `.reserve(new_cap)` | Bulk capacity | Pre-allocate arena capacity without changing `len`. |
+| `.len()` | Getter | Returns current `len` (`u64`). |
+| `.cap()` | Getter | Returns current allocated `cap` (`u64`). |
+| `.ptr()` | Getter | Returns real arena byte address (`u64`). |
+| `.at(idx)` | Getter (`.lerfu`) | Returns the `u8` byte at index `idx`. |
+
+Structs are first-class types in nested struct fields (`pos: .pos`, `name: .lerfu`), array element types (`cnino liste pts vasru 4 .point.`), and all `fancu` return types.
 
 - Typed variable declarations: `u8 b = 200.`
 - Assigning a boolean to a numeric type is a compile error (`type mismatch: cannot assign boolean to numeric type`).

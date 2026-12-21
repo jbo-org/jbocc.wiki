@@ -34,7 +34,7 @@ jbocc --run --eval "mi citka ti .i mi citka ma"
 
 ## Examples
 
-- [All Examples Index](Examples) — wiki pages for all **106 examples** (language features, peripheral demos, and all 78 target boards)
+- [All Examples Index](Examples) — wiki pages for all **107 examples** (language features, peripheral demos, and all 78 target boards)
   - Start with: [example](Example-example), [natural](Example-natural), [print](Example-print), [logic](Example-logic), [scope](Example-scope), [math](Example-math), [functions](Example-functions)
-  - Control flow & types: [if](Example-if), [while](Example-while), [for](Example-for), [do-while](Example-do-while), [array](Example-array), [list](Example-list), [map](Example-map), [overloading](Example-overloading), [struct](Example-struct), [methods](Example-methods), [package](Example-package)
+  - Control flow & types: [if](Example-if), [while](Example-while), [for](Example-for), [do-while](Example-do-while), [array](Example-array), [list](Example-list), [map](Example-map), [overloading](Example-overloading), [struct](Example-struct), [methods](Example-methods), [package](Example-package), [types](Example-types)
   - Hardware highlights: [blink](Example-blink), [display](Example-display), [cam](Example-cam), [cam-ov3660](Example-cam-ov3660), [uno-r4-matrix](Example-uno-r4-matrix), [sdr-ad9363](Example-sdr-ad9363), [heltec-lora-v4](Example-heltec-lora-v4), [wukong](Example-wukong)
