@@ -15,9 +15,9 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ```jbo
 # KLAYERS S3 3.49" IPS — S3 172x640 IPS touchscreen display init(4) & clear
-.display .spi(10, 11, 12, 13, 14).
-.display .init(4).
-.display .clear(0).
+minde .display .spi be 10, 11, 12, 13, 14 fanmo minde.
+minde .display .init be 4 fanmo minde.
+minde .display .clear be 0 fanmo minde.
 ```
 
 ## Makefile

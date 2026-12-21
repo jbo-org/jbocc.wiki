@@ -16,12 +16,12 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 ```jbo
 # Raytac AN54LQ-DB-15 — nRF54L15 chip-antenna demo board P1.09 blink
 led = 9.
-.gpio .output(led).
+minde .gpio .output be led fanmo minde.
 rapli.
-.gpio .high(led).
-.delay(300).
-.gpio .low(led).
-.delay(300).
+minde .gpio .high be led fanmo minde.
+minde .delay be 300 fanmo minde.
+minde .gpio .low be led fanmo minde.
+minde .delay be 300 fanmo minde.
 fanmo rapli.
 ```
 

@@ -22,14 +22,14 @@ Other onboard UNO R4 WiFi hardware (ESP32-S3 Wi-Fi/BLE bridge, CAN, 12-bit DAC, 
 ```jbo
 # Arduino UNO R4 WiFi (Renesas RA4M1) 12x8 LED Matrix demo.
 
-.matrix .clear().
-.matrix .set(0, 0, 1).
-.matrix .set(3, 5, 1).
-.matrix .set(3, 6, 1).
-.matrix .set(4, 5, 1).
-.matrix .set(4, 6, 1).
-.matrix .set(7, 11, 1).
-.matrix .show().
+minde .matrix .clear fanmo minde.
+minde .matrix .set be 0, 0, 1 fanmo minde.
+minde .matrix .set be 3, 5, 1 fanmo minde.
+minde .matrix .set be 3, 6, 1 fanmo minde.
+minde .matrix .set be 4, 5, 1 fanmo minde.
+minde .matrix .set be 4, 6, 1 fanmo minde.
+minde .matrix .set be 7, 11, 1 fanmo minde.
+minde .matrix .show fanmo minde.
 ```
 
 ## Makefile

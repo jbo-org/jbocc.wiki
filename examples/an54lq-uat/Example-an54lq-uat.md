@@ -16,12 +16,12 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 ```jbo
 # Raytac AN54LQ-UAT — nRF54L15 BLE 6.0 u.FL AT module P1.07 pulse
 led = 7.
-.gpio .output(led).
+minde .gpio .output be led fanmo minde.
 rapli.
-.gpio .high(led).
-.delay(150).
-.gpio .low(led).
-.delay(600).
+minde .gpio .high be led fanmo minde.
+minde .delay be 150 fanmo minde.
+minde .gpio .low be led fanmo minde.
+minde .delay be 600 fanmo minde.
 fanmo rapli.
 ```
 

@@ -16,7 +16,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 ```jbo
 # Linux PowerPC64 LE — PowerPC64 LE ELFv2 TOC-relative puts check
 mi cusku lu linux powerpc sixty four le li'u.
-64 * 2.
+64 pilji 2.
 ```
 
 ## Makefile

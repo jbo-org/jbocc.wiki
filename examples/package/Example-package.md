@@ -34,8 +34,8 @@ stura .apple
     weight: f64.
 fanmo stura.
 
-fancu .double(x) f64 gasnu
-    xruti x * 2.
+fancu .double sepi x jalge f64 gasnu
+    xruti x pilji 2.
 fanmo fancu.
 
 girzu .my .cool.
@@ -64,7 +64,7 @@ cnino .apple importedApple.
 importedApple.weight = 175.
 importedApple.weight.
 
-.double(importedApple.weight).
+minde .double be importedApple.weight fanmo minde.
 ```
 
 ## Makefile

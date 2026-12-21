@@ -29,25 +29,25 @@ jbocc --run types.jbo
 cnino .lerfu msg.
 msg = lu coi ro do li'u.
 msg.
-gasnu .len() fi msg.
-gasnu .at(0) fi msg.
-gasnu .ptr() fi msg > 0.
+gasnu .len fi msg.
+gasnu .at be 0 fi msg.
+gasnu .ptr fi msg > 0.
 
 # Bulk reserve & resize, incremental grow
-gasnu .reserve(64) fi msg.
-gasnu .cap() fi msg.
-gasnu .grow(4) fi msg.
-gasnu .len() fi msg.
-gasnu .resize(5) fi msg.
-gasnu .len() fi msg.
+gasnu .reserve be 64 fi msg.
+gasnu .cap fi msg.
+gasnu .grow be 4 fi msg.
+gasnu .len fi msg.
+gasnu .resize be 5 fi msg.
+gasnu .len fi msg.
 
 # Arena-backed array resizing
 cnino liste nums vasru 4 f64.
-gasnu .len() fi nums.
-gasnu .grow(2) fi nums.
-gasnu .resize(10) fi nums.
-gasnu .reserve(32) fi nums.
-gasnu .ptr() fi nums > 0.
+gasnu .len fi nums.
+gasnu .grow be 2 fi nums.
+gasnu .resize be 10 fi nums.
+gasnu .reserve be 32 fi nums.
+gasnu .ptr fi nums > 0.
 
 # Structs as nested fields and arrays of structs
 stura .pos
@@ -61,8 +61,8 @@ stura .entity
 fanmo stura.
 
 cnino liste swarm vasru 3 .entity.
-gasnu .len() fi swarm.
-gasnu .grow(5) fi swarm.
+gasnu .len fi swarm.
+gasnu .grow be 5 fi swarm.
 ```
 
 ## Makefile

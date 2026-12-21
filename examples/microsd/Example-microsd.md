@@ -40,16 +40,16 @@ See the [examples index](Examples) and the [language reference](Language-Specifi
 cs = 5.
 clk = 18.
 mosi = 23.
-.gpio .output(cs).
-.gpio .output(clk).
-.gpio .output(mosi).
-.gpio .high(cs).
-.delay(10).
+minde .gpio .output be cs fanmo minde.
+minde .gpio .output be clk fanmo minde.
+minde .gpio .output be mosi fanmo minde.
+minde .gpio .high be cs fanmo minde.
+minde .delay be 10 fanmo minde.
 rapli.
-    .gpio .low(cs).
-    .delay(1).
-    .gpio .high(cs).
-    .delay(500).
+    minde .gpio .low be cs fanmo minde.
+    minde .delay be 1 fanmo minde.
+    minde .gpio .high be cs fanmo minde.
+    minde .delay be 500 fanmo minde.
 fanmo rapli.
 ```
 

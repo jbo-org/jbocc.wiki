@@ -22,7 +22,7 @@ Edit `ant_sw` and camera pin variables in [cam-ov3660.jbo](#source-camov3660jbo)
 # 16MB Flash, 8MB Octal PSRAM. Pins are configurable for your board.
 
 ant_sw = 21.
-.antenna .mode(ant_sw, 1).
+minde .antenna .mode be ant_sw, 1 fanmo minde.
 
 siod = 4.
 sioc = 5.
@@ -39,12 +39,12 @@ d5 = 18.
 d6 = 17.
 d7 = 16.
 
-.cam .sensor(3660).
-.cam .sccb(siod, sioc).
-.cam .sync(xclk, pclk, vsync, href).
-.cam .data(d0, d1, d2, d3, d4, d5, d6, d7).
-.cam .init(10).
-.cam .capture().
+minde .cam .sensor be 3660 fanmo minde.
+minde .cam .sccb be siod, sioc fanmo minde.
+minde .cam .sync be xclk, pclk, vsync, href fanmo minde.
+minde .cam .data be d0, d1, d2, d3, d4, d5, d6, d7 fanmo minde.
+minde .cam .init be 10 fanmo minde.
+minde .cam .capture fanmo minde.
 ```
 
 ## Makefile

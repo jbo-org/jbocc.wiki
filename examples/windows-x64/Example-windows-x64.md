@@ -16,7 +16,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 ```jbo
 # Windows x64 — Win64 PE/COFF shadow-space ABI check
 mi cusku lu windows sixty four pe abi li'u.
-32 + 8.
+32 sumji 8.
 ```
 
 ## Makefile

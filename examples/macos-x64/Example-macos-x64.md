@@ -16,7 +16,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 ```jbo
 # macOS Intel x86-64 — Mach-O Intel x86-64 host check with Mach-O symbol math
 mi cusku lu macos intel sixty four mach li'u.
-64 * 16.
+64 pilji 16.
 ```
 
 ## Makefile

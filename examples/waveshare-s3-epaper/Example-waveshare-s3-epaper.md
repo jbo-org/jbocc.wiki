@@ -15,9 +15,9 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ```jbo
 # Waveshare S3 1.69" E6 e-Paper — S3 Spectra 6 full-color e-paper init(3) & clear
-.display .spi(10, 11, 12, 13, 14).
-.display .init(3).
-.display .clear(0).
+minde .display .spi be 10, 11, 12, 13, 14 fanmo minde.
+minde .display .init be 3 fanmo minde.
+minde .display .clear be 0 fanmo minde.
 ```
 
 ## Makefile

@@ -15,11 +15,11 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ```jbo
 # ESP32-S3 — ESP32-S3 OV2640 camera capture (LCD_CAM + GDMA)
-.cam .sccb(4, 5).
-.cam .sync(15, 13, 6, 7).
-.cam .data(11, 9, 8, 10, 12, 18, 17, 16).
-.cam .init(10).
-.cam .capture().
+minde .cam .sccb be 4, 5 fanmo minde.
+minde .cam .sync be 15, 13, 6, 7 fanmo minde.
+minde .cam .data be 11, 9, 8, 10, 12, 18, 17, 16 fanmo minde.
+minde .cam .init be 10 fanmo minde.
+minde .cam .capture fanmo minde.
 ```
 
 ## Makefile

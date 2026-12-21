@@ -16,12 +16,12 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 ```jbo
 # Seeed XIAO MG24 — EFR32MG24 Cortex-M33 LED pin 0 blink
 led = 0.
-.gpio .output(led).
+minde .gpio .output be led fanmo minde.
 rapli.
-.gpio .high(led).
-.delay(500).
-.gpio .low(led).
-.delay(500).
+minde .gpio .high be led fanmo minde.
+minde .delay be 500 fanmo minde.
+minde .gpio .low be led fanmo minde.
+minde .delay be 500 fanmo minde.
 fanmo rapli.
 ```
 

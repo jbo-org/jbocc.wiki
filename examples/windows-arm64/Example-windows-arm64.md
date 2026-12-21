@@ -16,7 +16,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 ```jbo
 # Windows ARM64 — Win64 ARM64 PE/COFF host check
 mi cusku lu windows arm sixty four pe li'u.
-64 * 64.
+64 pilji 64.
 ```
 
 ## Makefile

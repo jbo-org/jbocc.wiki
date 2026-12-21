@@ -16,12 +16,12 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 ```jbo
 # Waveshare S3 2.06" Watch — S3R8 32MB Flash watch GPIO 21 haptic/LED pulse
 led = 21.
-.gpio .output(led).
+minde .gpio .output be led fanmo minde.
 rapli.
-.gpio .high(led).
-.delay(150).
-.gpio .low(led).
-.delay(850).
+minde .gpio .high be led fanmo minde.
+minde .delay be 150 fanmo minde.
+minde .gpio .low be led fanmo minde.
+minde .delay be 850 fanmo minde.
 fanmo rapli.
 ```
 

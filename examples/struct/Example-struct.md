@@ -53,9 +53,9 @@ fanmo stura.
 # Operator overloading on structs: binary '+', '==', '*', and unary '-'
 pamei (a: .vec) + (b: .vec) .vec gasnu
     cnino .vec res.
-    res.x = a.x + b.x.
-    res.y = a.y + b.y.
-    res.z = a.z + b.z.
+    res.x = a.x sumji b.x.
+    res.y = a.y sumji b.y.
+    res.z = a.z sumji b.z.
     xruti res.
 fanmo pamei.
 
@@ -64,14 +64,14 @@ pamei (a: .vec) == (b: .vec) jetnu gasnu
 fanmo pamei.
 
 pamei (a: .vec) * (b: .vec) f64 gasnu
-    xruti a.x * b.x + a.y * b.y + a.z * b.z.
+    xruti a.x pilji b.x sumji a.y pilji b.y sumji a.z pilji b.z.
 fanmo pamei.
 
 pamei -(a: .vec) .vec gasnu
     cnino .vec res.
-    res.x = 0 - a.x.
-    res.y = 0 - a.y.
-    res.z = 0 - a.z.
+    res.x = 0 vimcu a.x.
+    res.y = 0 vimcu a.y.
+    res.z = 0 vimcu a.z.
     xruti res.
 fanmo pamei.
 
@@ -86,7 +86,7 @@ v2.y = 5.
 v2.z = 6.
 
 cnino .vec sum.
-sum = v1 + v2.
+sum = v1 sumji v2.
 sum.x.
 sum.y.
 sum.z.
@@ -99,7 +99,7 @@ neg.z.
 
 v1 == v1.
 v1 == v2.
-v1 * v2.
+v1 pilji v2.
 ```
 
 ## Makefile

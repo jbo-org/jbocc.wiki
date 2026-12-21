@@ -15,12 +15,12 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ```jbo
 # Arduino UNO R4 WiFi — RA4M1 12x8 LED matrix corner frame
-.matrix .clear().
-.matrix .set(0, 0, 1).
-.matrix .set(0, 11, 1).
-.matrix .set(7, 0, 1).
-.matrix .set(7, 11, 1).
-.matrix .show().
+minde .matrix .clear fanmo minde.
+minde .matrix .set be 0, 0, 1 fanmo minde.
+minde .matrix .set be 0, 11, 1 fanmo minde.
+minde .matrix .set be 7, 0, 1 fanmo minde.
+minde .matrix .set be 7, 11, 1 fanmo minde.
+minde .matrix .show fanmo minde.
 ```
 
 ## Makefile

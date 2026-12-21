@@ -16,12 +16,12 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 ```jbo
 # Arduino UNO Q MCU — STM32U585 PA5 status LED blink
 pa5 = 5.
-.gpio .output(pa5).
+minde .gpio .output be pa5 fanmo minde.
 rapli.
-.gpio .high(pa5).
-.delay(400).
-.gpio .low(pa5).
-.delay(400).
+minde .gpio .high be pa5 fanmo minde.
+minde .delay be 400 fanmo minde.
+minde .gpio .low be pa5 fanmo minde.
+minde .delay be 400 fanmo minde.
 fanmo rapli.
 ```
 

@@ -16,12 +16,12 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 ```jbo
 # Nordic nRF54L15-DK — nRF54L15 Cortex-M33 @ 128 MHz P1.10 LED blink
 led = 10.
-.gpio .output(led).
+minde .gpio .output be led fanmo minde.
 rapli.
-.gpio .high(led).
-.delay(250).
-.gpio .low(led).
-.delay(250).
+minde .gpio .high be led fanmo minde.
+minde .delay be 250 fanmo minde.
+minde .gpio .low be led fanmo minde.
+minde .delay be 250 fanmo minde.
 fanmo rapli.
 ```
 

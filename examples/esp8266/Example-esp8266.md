@@ -16,12 +16,12 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 ```jbo
 # Freenove ESP8266 — ESP8266 onboard LED (GPIO 2) blink @ 160 MHz
 led = 2.
-.gpio .output(led).
+minde .gpio .output be led fanmo minde.
 rapli.
-.gpio .high(led).
-.delay(400).
-.gpio .low(led).
-.delay(400).
+minde .gpio .high be led fanmo minde.
+minde .delay be 400 fanmo minde.
+minde .gpio .low be led fanmo minde.
+minde .delay be 400 fanmo minde.
 fanmo rapli.
 ```
 

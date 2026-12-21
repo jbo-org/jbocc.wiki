@@ -16,12 +16,12 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 ```jbo
 # KLAYERS ESP32-P4 Ethernet — KLAYERS P4 100 Mbps RJ45 status GPIO 32 blink
 eth_led = 32.
-.gpio .output(eth_led).
+minde .gpio .output be eth_led fanmo minde.
 rapli.
-.gpio .high(eth_led).
-.delay(300).
-.gpio .low(eth_led).
-.delay(300).
+minde .gpio .high be eth_led fanmo minde.
+minde .delay be 300 fanmo minde.
+minde .gpio .low be eth_led fanmo minde.
+minde .delay be 300 fanmo minde.
 fanmo rapli.
 ```
 
