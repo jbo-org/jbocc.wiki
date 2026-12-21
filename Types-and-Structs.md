@@ -1,0 +1,73 @@
+# Types and Structs
+
+`jbocc` enforces a formal static type system with fixed bit-sized numeric types, checked conversions, and named structs with template composition. See [Example-overloading](Example-overloading) and [Example-struct](Example-struct).
+
+## Formal Type System
+
+Defined in `include/types.h` and `src/types.c`:
+
+| Canonical Type | Aliases | Range / Notes |
+|---|---|---|
+| `i8` | — | Signed integer, `-128..127` |
+| `i16` | — | Signed integer, `-32768..32767` |
+| `i32` | — | Signed 32-bit integer |
+| `i64` | `int` | Signed integer (`trunc(in) == in`) |
+| `u8` | — | Unsigned integer, `0..255` |
+| `u16` | — | Unsigned integer, `0..65535` |
+| `u32` | — | Unsigned 32-bit integer |
+| `u64` | `uint` | Non-negative integer |
+| `f32` | `float` | Single-precision float (cast via `(float)in`) |
+| `f64` | `double`, `namcu`, `number`, `numbers` | Double-precision float |
+| `jetnu` | `bool`, `bools`, `boolean`, `booleans` | Boolean (`> 0` is true) |
+| `lerfu` | `string`, `strings`, `text` | String |
+| `noda` | `void`, `none` | Void / no return value |
+
+- Typed variable declarations: `u8 b = 200.`
+- Assigning a boolean to a numeric type is a compile error (`type mismatch: cannot assign boolean to numeric type`).
+- Out-of-range values, non-integers for integer types, and non-finite floats are static compile errors.
+- Formal types also apply to function return types, typed `cnino liste` arrays, struct fields, and `pamei` operator overloads.
+
+## Structs (`stura`)
+
+Named structs use Lojban **`stura`** (*struct*) with the same multi-word dotted naming convention as `fancu` (no parameter list or function body), closed by **`fanmo stura`**.
+
+```text
+stura .pos
+    x: f64.
+    y: f64.
+fanmo stura.
+
+stura .named
+    label: lerfu.
+fanmo stura.
+```
+
+### Template Composition (`vasru`)
+
+Structs may include fields from **zero, one, or multiple** template structs via `vasru`:
+
+```text
+stura .point vasru .pos
+    z: f64.
+fanmo stura.
+
+stura .vec vasru .pos, .named
+    z: f64.
+fanmo stura.
+```
+
+### Instantiation & Field Access
+
+- Create an instance with `cnino .dotted .name <instance>.`
+- Fields default to `0` (numeric), `false` (`jetnu`), or `""` (`lerfu`).
+- Field assignments (`p.x = 1.5.`) are statically type- and range-checked.
+- Fields accept any formal type (`i8..i64`, `u8..u64`, `f32`, `f64`, `namcu`, `jetnu`, `lerfu`).
+- Structs fully support `pamei` operator overloading (binary and unary, taking and returning structs or primitives). See [Functions and Operator Overloading](Functions-and-Operator-Overloading).
+
+### Limits
+
+| Limit | Value |
+|---|---|
+| Struct definitions | Up to 64 |
+| Fields per struct | Up to 32 |
+| Struct instances | Up to 128 |
