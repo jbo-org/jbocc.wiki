@@ -19,6 +19,7 @@ Hardware operations (GPIO, delay, `rapli`, camera, display, LED matrix, RF, LoRa
 - **Case insensitivity**: Language keywords, predicates, terms, and dotted identifiers are case-insensitive.
 - **Comments**: `#` starts a comment that runs to the physical end of the line.
 - **Blank lines**: Ignored.
+- **Whitespace**: Any uninterrupted run of whitespace (space, tab, newline, or any combination of those) separates keywords and tokens, as long as there is at least one.
 - **Period-delimited mode**: When a source contains full-stop separators (`.`), newlines act as whitespace everywhere except inside a token or after `#`. The final period is optional.
   - Decimal points (e.g., `3.14`), leading dots in names (e.g., `.square`), and the Lojban separator `.i` are preserved.
   - Separate a number from a following numeric statement with a space after the period: `1. 2.`.
