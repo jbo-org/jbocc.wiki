@@ -67,16 +67,18 @@ selbri   = [je'a] [se] predicate | predicate predicate
 
 ## Quoted Printing
 
-`jbocc` treats `mi cusku lu <words> li'u` as a print instruction by convention. The quote is pure data and asserts no facts.
+`jbocc` supports two forms of explicit printing:
 
-- **Default mode**: normalizes case and spacing; accepts 1–11 words of letters and apostrophes, up to 127 characters, without nested quotes or sentence separators.
-- **English mode (`--english` / `-e`)**: translates supported 3-word quotes at compile time:
-  - Subject: `mi` (`I`) or `do` (`you`)
-  - Predicate: `prami`, `pendo`, `nelci`, or `citka`
-  - Object: `mi`, `do`, or `ti`
-  - Example: `mi cusku lu mi citka ti li'u` → `I eat this.`
-  - Other translations produce a line-numbered compile error.
-  - `--english` affects only print instructions.
+1. **Standalone `cusku` / `print`** *(v0.7.0+ / v0.7.1)*: accepts **only** a quoted string (`"..."` or `lu ... li'u`) or a `.lerfu` string variable (e.g. `cusku msg.` / `print msg.`). Original case inside `"..."` is preserved. Bare unquoted words that are not `.lerfu` variables fail with a compile error rather than printing literally.
+2. **Legacy `mi cusku lu <words> li'u`** (quote data, asserts no facts):
+   - **Default mode**: normalizes case and spacing; accepts 1–11 words of letters and apostrophes, up to 127 characters, without nested quotes or sentence separators.
+   - **English mode (`--english` / `-e`)**: translates supported 3-word quotes at compile time:
+     - Subject: `mi` (`I`) or `do` (`you`)
+     - Predicate: `prami`, `pendo`, `nelci`, or `citka`
+     - Object: `mi`, `do`, or `ti`
+     - Example: `mi cusku lu mi citka ti li'u` → `I eat this.`
+     - Other translations produce a line-numbered compile error.
+     - `--english` affects only print instructions.
 
 ```sh
 jbocc --run -e --eval "mi cusku lu mi citka ti li'u"

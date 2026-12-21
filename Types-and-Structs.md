@@ -56,7 +56,7 @@ stura .pos
 fanmo stura.
 
 stura .named
-    label: lerfu.
+    label: .lerfu.
 fanmo stura.
 ```
 

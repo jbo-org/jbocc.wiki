@@ -7,10 +7,10 @@
 1. **Read & normalize** the entire source file (or `--eval` string / stdin) before execution or code generation.
 2. **Parse & compile sentences** into an instruction stream (`ASSERT`, `ASK`, `FIND`, `TEST`, `PRINT`, `ENTER`, `LEAVE`, and device opcodes).
 3. **Evaluate / emit**:
-   - `--run`: evaluates the instruction stream and prints results directly.
+   - `--run`: sets the global `EVAL` flag to `1`, evaluates the program, and prints both explicit `cusku`/`print` output and bare expression results.
    - `--emit`: prints the lowered instruction listing (device ops, scopes, assertions, prints). `test` expressions are rejected in `--emit` mode.
-   - `--wasm FILE`: emits a portable WebAssembly module exporting `memory` and `run()` and importing `env.write(ptr, len)`.
-   - `-S` / `-c` / default: emits native assembly, optionally invokes the target assembler/linker directly (no intermediate C).
+   - `--wasm FILE`: compiles with `EVAL = 0` to a portable WebAssembly module exporting `memory` and `run()` and importing `env.write(ptr, len)`.
+   - `-S` / `-c` / default: compiles with `EVAL = 0` to native assembly, optionally invoking the target assembler/linker directly (no intermediate C). Bare expressions do not emit output without an explicit `cusku` / `print` statement.
 
 Hardware operations (GPIO, delay, `rapli`, camera, display, LED matrix, RF, LoRa, servo/motor) are folded for their arguments once, then emitted to execute at runtime on the selected microcontroller target. Direct execution (`--run`), desktop binaries, and WebAssembly reject hardware operations.
 

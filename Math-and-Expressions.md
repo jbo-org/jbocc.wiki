@@ -7,7 +7,7 @@
 Write one expression per sentence:
 
 - Top-level assignments (`x = 10.`) store a value silently.
-- Other expressions (including calls and `++`/`--` updates) print their result.
+- Other expressions (including calls and `++`/`--` updates) print their result **only when the global `EVAL` flag is true** (`--run`). When compiling (`-S`, `-c`, `--wasm`, or linking), `EVAL` is false and output requires an explicit `cusku` / `print` statement.
 - The optional prefix `math` explicitly selects the expression parser.
 - Use parentheses `(...)` to group operands.
 
