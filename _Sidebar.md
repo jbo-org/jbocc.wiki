@@ -13,6 +13,7 @@
 - [Functions & Overloading](Functions-and-Operator-Overloading)
 - [Control Flow](Control-Flow)
 - [Types & Structs](Types-and-Structs)
+- [Packages](Packages)
 - [Collections](Collections)
 - [Hardware Built-ins](Hardware-and-Embedded-Built-ins)
 - [Targets & CLI](Targets-and-CLI-Reference)
@@ -36,6 +37,7 @@
 - [overloading](Example-overloading)
 - [struct](Example-struct)
 - [methods](Example-methods)
+- [package](Example-package)
 
 ### Hardware Demos
 

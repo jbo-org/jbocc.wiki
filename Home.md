@@ -27,13 +27,14 @@ jbocc --run --eval "mi citka ti .i mi citka ma"
 - [Functions and Operator Overloading](Functions-and-Operator-Overloading) — dotted names, `fancu`, `xruti`, closures, and `pamei` overloads
 - [Control Flow](Control-Flow) — `ganai` (`if`), `cabna` (`while`), `ro` (`for`), and `gasnu ... cabna` (`do-while`)
 - [Types and Structs](Types-and-Structs) — fixed-width numeric types (`i8..u64`, `f32`, `f64`), `stura`, and `vasru` composition
+- [Packages](Packages) — `girzu` namespaces, `girzu .` global reset, and `pilno` imports
 - [Collections](Collections) — arrays (`cnino liste`), lists (`cnino porsi`), and maps (`cnino mapti`)
 - [Hardware and Embedded Built-ins](Hardware-and-Embedded-Built-ins) — GPIO, delay, `rapli`, display, camera, LED matrix, RF, LoRa, servo/motor, and pin rules
 - [Targets and CLI Reference](Targets-and-CLI-Reference) — all 78 targets, flags, toolchains, cross-compilation, and WebAssembly
 
 ## Examples
 
-- [All Examples Index](Examples) — wiki pages for all **105 examples** (language features, peripheral demos, and all 78 target boards)
+- [All Examples Index](Examples) — wiki pages for all **106 examples** (language features, peripheral demos, and all 78 target boards)
   - Start with: [example](Example-example), [natural](Example-natural), [print](Example-print), [logic](Example-logic), [scope](Example-scope), [math](Example-math), [functions](Example-functions)
-  - Control flow & types: [if](Example-if), [while](Example-while), [for](Example-for), [do-while](Example-do-while), [array](Example-array), [list](Example-list), [map](Example-map), [overloading](Example-overloading), [struct](Example-struct), [methods](Example-methods)
+  - Control flow & types: [if](Example-if), [while](Example-while), [for](Example-for), [do-while](Example-do-while), [array](Example-array), [list](Example-list), [map](Example-map), [overloading](Example-overloading), [struct](Example-struct), [methods](Example-methods), [package](Example-package)
   - Hardware highlights: [blink](Example-blink), [display](Example-display), [cam](Example-cam), [cam-ov3660](Example-cam-ov3660), [uno-r4-matrix](Example-uno-r4-matrix), [sdr-ad9363](Example-sdr-ad9363), [heltec-lora-v4](Example-heltec-lora-v4), [wukong](Example-wukong)

@@ -75,6 +75,7 @@ Hardware operations (GPIO, delay, `rapli`, camera, display, LED matrix, RF, LoRa
 - [Functions and Operator Overloading](Functions-and-Operator-Overloading)
 - [Control Flow](Control-Flow)
 - [Types and Structs](Types-and-Structs)
+- [Packages](Packages)
 - [Collections](Collections)
 - [Hardware and Embedded Built-ins](Hardware-and-Embedded-Built-ins)
 - [Targets and CLI Reference](Targets-and-CLI-Reference)
