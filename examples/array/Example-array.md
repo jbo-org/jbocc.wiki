@@ -33,8 +33,8 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 # Types: lerfu (string), namcu (number), jetnu (boolean).
 
 cnino liste foo vasru 12 lerfu.
-cmima 0 pe foo = lu hello world li'u.
-cmima 1 pe foo = lu lojban array li'u.
+cmima 0 pe foo = "hello world".
+cmima 1 pe foo = "lojban array".
 klani foo.
 cmima 0 pe foo.
 cmima 1 pe foo.
