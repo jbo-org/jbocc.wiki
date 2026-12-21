@@ -102,3 +102,46 @@ fanmo pamei.
 ```
 
 See [Types and Structs](Types-and-Structs) for struct definitions and template composition.
+
+## Type Methods (`pe` and `gasnu ... fi`) *(v0.5.1)*
+
+Attach methods to any struct or formal primitive type (`i8..i64`, `u8..u64`, `f32`, `f64`/`namcu`, `jetnu`, `lerfu`) using natural-language Lojban syntax. See [Example-methods](Example-methods).
+
+### Defining & Calling
+
+- **Define**: `fancu .dotted .name(params) pe <type> <ret_type> gasnu ... fanmo fancu.`
+- **Call**: `gasnu .dotted .name(args) fi <receiver>.`
+- **Receiver (`sevzi`)**: Inside the method body, `sevzi` (*self*) aliases the receiver directly. For struct receivers, mutations to `sevzi.<field>` (via `=`, `+=`, `-=`, `*=`, `/=`) persist on the caller's instance in place.
+- **Template inheritance (`vasru`)**: Lookup checks the receiver's exact type first, then recursively searches its `vasru` template structs in declaration order. A method defined on the child struct overrides the template's method.
+- **Standalone & expression use**: Works both as a standalone statement (prints non-`noda` return values; silent for `noda`) and inside expressions, assignments, conditions, and `xruti` (including nested calls like `gasnu .helper() fi sevzi`).
+
+```text
+stura .tree
+    wood: f64.
+fanmo stura.
+
+stura .oak .tree vasru .tree
+    hardness: f64.
+fanmo stura.
+
+fancu .chop .wood(n) pe .tree f64 gasnu
+    sevzi.wood -= n.
+    xruti sevzi.wood.
+fanmo fancu.
+
+cnino .oak .tree myOak.
+myOak.wood = 10.
+remaining = gasnu .chop .wood(4) fi myOak.
+remaining.    # 6
+myOak.wood.   # 6
+```
+
+Primitive types work the same way:
+
+```text
+fancu .double() pe f64 f64 gasnu
+    xruti sevzi * 2.
+fanmo fancu.
+
+gasnu .double() fi 21.   # 42
+```

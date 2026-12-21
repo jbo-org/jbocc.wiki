@@ -1,6 +1,6 @@
 # Examples Index
 
-Every example in `jbocc/examples/` has its own wiki page (**104** total).
+Every example in `jbocc/examples/` has its own wiki page (**105** total).
 
 ## Language & Feature Examples
 
@@ -22,6 +22,7 @@ Every example in `jbocc/examples/` has its own wiki page (**104** total).
 | [map](Example-map) | Heterogeneous maps (any-type keys & values) with `cnino mapti <name>` |
 | [overloading](Example-overloading) | Fixed bit-sized types (`i8..u64`, `f32/f64`) and `pamei` operator overloading |
 | [struct](Example-struct) | Named structs with dotted names (`stura .name ... fanmo stura`) and typed fields |
+| [methods](Example-methods) | Type methods (`pe <type>`) and calls (`gasnu .m(...) fi <obj>`) with `sevzi` and `vasru` inheritance |
 
 ## Hardware & Peripheral Demos
 

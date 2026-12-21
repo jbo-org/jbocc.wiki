@@ -35,6 +35,7 @@
 - [map](Example-map)
 - [overloading](Example-overloading)
 - [struct](Example-struct)
+- [methods](Example-methods)
 
 ### Hardware Demos
 

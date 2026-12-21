@@ -62,7 +62,7 @@ fanmo stura.
 - Fields default to `0` (numeric), `false` (`jetnu`), or `""` (`lerfu`).
 - Field assignments (`p.x = 1.5.`) are statically type- and range-checked.
 - Fields accept any formal type (`i8..i64`, `u8..u64`, `f32`, `f64`, `namcu`, `jetnu`, `lerfu`).
-- Structs fully support `pamei` operator overloading (binary and unary, taking and returning structs or primitives). See [Functions and Operator Overloading](Functions-and-Operator-Overloading).
+- Structs fully support `pamei` operator overloading (binary and unary, taking and returning structs or primitives) and `pe` / `gasnu ... fi` methods with `vasru` template inheritance (v0.5.1). See [Functions and Operator Overloading](Functions-and-Operator-Overloading).
 
 ### Limits
 
