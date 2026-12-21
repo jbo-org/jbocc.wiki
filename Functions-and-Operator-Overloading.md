@@ -45,6 +45,15 @@ Every function header **must declare a return type** before `gasnu`:
 | `lerfu` (`string`) | Returns a string |
 | `noda` (`void`) | Returns nothing; cannot use `xruti <expr>` |
 | `.struct .name` | Returns a struct instance |
+| `liste pe <type>` (`array of <type>`) | Returns an arena-backed array (`xruti cnino liste pe <type> vasru <size>`) |
+
+Parameters may include an optional leading dot (`.x` aliases `x` inside the body) and an optional type annotation (`du` / `is`). The optional `jalge` (`returns`) keyword may precede the return type:
+
+```text
+function .doofus(.x is i32) returns array of string does
+return new array of string size .x
+end function
+```
 
 - Non-`noda` functions must return a value explicitly using `xruti <expr>`.
 - `fanmo fancu` (two words) closes the function. Bare `fanmo` is not valid.

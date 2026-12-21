@@ -42,6 +42,7 @@ Every language file conforms to Draft 2020-12 JSON Schema with required properti
 | `gasnu` | `does` (also `do`) |
 | `fanmo` | `end` |
 | `xruti` | `return` |
+| `du` / `jalge` | `is` / `returns` |
 | `ganai` / `gi` | `if` / `then` |
 | `cabna` / `ro` / `rapli` | `while` / `for` / `loop` |
 | `stura` / `pamei` | `struct` / `operator` |
