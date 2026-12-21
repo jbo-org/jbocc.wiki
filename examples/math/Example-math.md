@@ -50,8 +50,8 @@ All expressions are evaluated at compile time using C double precision (signed 3
 # Arithmetic is evaluated before code generation.
 x = 2
 x **= 3
-x + 4 * 2
-x / 5
+x sumji 4 pilji 2
+x dilcu 5
 x // 3
 x % 3
 x ^ 3
