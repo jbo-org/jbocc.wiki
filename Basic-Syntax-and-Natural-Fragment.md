@@ -23,8 +23,14 @@
 | `pendo` | is a friend of |
 | `nelci` | likes |
 | `citka` | eats |
+| `dunda` | gives |
+| `zvati` | is at / located at |
+| `ponse` | possesses / owns |
+| `djuno` | knows |
+| `zgana` | observes / senses |
+| `tavla` | speaks to |
 
-`include/brivla.h` defines the four implemented roots and three word classes (`GISMU`, `LUJVO`, `FUHIVLA`). `include/gismu.h` lists all 1,342 official five-letter headwords for diagnostic purposes only.
+`include/brivla.h` defines the ten implemented roots and three word classes (`GISMU`, `LUJVO`, `FUHIVLA`). `include/gismu.h` lists all 1,342 official five-letter headwords for diagnostic purposes only.
 
 ### Grammatical Families (cmavo)
 
@@ -32,8 +38,8 @@ Defined in `include/cmavo.h`:
 
 | Family | Members and meaning | Implementation |
 |---|---|---|
-| **SE** | `se`, `te`, `ve`, `xe` exchange x1 with x2, x3, x4, x5 respectively | `se` swaps arguments. Higher places are unavailable. |
-| **NAhE** | `je'a` affirms, `na'e` means other than, `no'e` marks a neutral midpoint, `to'e` marks the opposite | Only `je'a` executes. Scalar opposition is not Boolean negation. |
+| **SE** | `se`, `te`, `ve`, `xe` exchange x1 with x2, x3, x4, x5 respectively | All four execute (`se` swaps x1/x2; `te`/`ve`/`xe` occupy independent conversion planes). |
+| **NAhE** | `je'a` affirms, `na'e` means other than, `no'e` marks a neutral midpoint, `to'e` marks the opposite | All four execute as independent scalar slots (distinct from Boolean `na`). |
 | **NA** | `na` negates a bridi, `ja'a` affirms it | Explicitly negative facts are stored separately. No consistency checking or inference. |
 
 ## Basic Syntax
