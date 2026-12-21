@@ -1,6 +1,6 @@
 # Examples Index
 
-Every example in `jbocc/examples/` has its own wiki page (**107** total).
+Every example in `jbocc/examples/` has its own wiki page (**108** total).
 
 ## Language & Feature Examples
 
@@ -25,6 +25,7 @@ Every example in `jbocc/examples/` has its own wiki page (**107** total).
 | [methods](Example-methods) | Type methods (`pe <type>`) and calls (`gasnu .m(...) fi <obj>`) with `sevzi` and `vasru` inheritance |
 | [package](Example-package) | Package namespaces (`girzu`), global reset (`girzu .`), and imports (`pilno`) |
 | [types](Example-types) | v0.6.0 arena-backed `.lerfu` string struct, resizing methods, and first-class structs |
+| [english](Example-english) | Alternate input token language (`-il en` / `--input-language lang/en.json`) |
 
 ## Hardware & Peripheral Demos
 

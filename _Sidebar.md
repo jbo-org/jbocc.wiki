@@ -16,6 +16,7 @@
 - [Packages](Packages)
 - [Collections](Collections)
 - [Hardware Built-ins](Hardware-and-Embedded-Built-ins)
+- [Input Languages](Input-Languages)
 - [Targets & CLI](Targets-and-CLI-Reference)
 
 ### Core Examples
@@ -39,6 +40,7 @@
 - [methods](Example-methods)
 - [package](Example-package)
 - [types](Example-types)
+- [english](Example-english)
 
 ### Hardware Demos
 

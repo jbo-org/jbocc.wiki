@@ -78,4 +78,5 @@ Hardware operations (GPIO, delay, `rapli`, camera, display, LED matrix, RF, LoRa
 - [Packages](Packages)
 - [Collections](Collections)
 - [Hardware and Embedded Built-ins](Hardware-and-Embedded-Built-ins)
+- [Input Languages](Input-Languages)
 - [Targets and CLI Reference](Targets-and-CLI-Reference)
