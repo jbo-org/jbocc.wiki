@@ -55,6 +55,24 @@ return new array of string size .x
 end function
 ```
 
+### Higher-Order Function Parameters
+
+Parameters may be multi-word dotted names (e.g. `.cut .tree`) and accept function signatures (`du fancu(...) [jalge] <ret>` / `is function(...) returns <ret>`). Pass functions by dotted name; callback arity is validated at call time:
+
+```text
+function .cut .forest(
+    .cut .tree is function(.times is i32) returns array of .plank,
+    .forest is array of .tree
+) returns array of .plank does
+    .planks is new array of .plank.
+    for .current .tree in .forest do
+        .cut .planks is .cut .tree(.current .tree).
+        do .extend(.cut .planks) to .planks.
+    end for.
+    return .planks.
+end function.
+```
+
 - Non-`noda` functions must return a value explicitly using `xruti <expr>`.
 - `fanmo fancu` (two words) closes the function. Bare `fanmo` is not valid.
 - Function bodies cannot contain nested declarations, bridi, or print statements.

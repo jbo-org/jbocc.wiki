@@ -36,7 +36,7 @@ foo[0].
 
 Limits: size `<n>` in `0..4096`; up to **128** arrays per program. Out-of-bounds indices or type mismatches are compile errors.
 
-Since **v0.6.0**, `cnino liste` arrays also accept struct element types (`cnino liste swarm vasru 3 .entity.`), are backed by a real compile-time arena pointer, and support resizing via `gasnu .grow(d) fi arr.`, `gasnu .resize(n) fi arr.`, `gasnu .reserve(n) fi arr.`, `gasnu .len() fi arr.`, `gasnu .cap() fi arr.`, and `gasnu .ptr() fi arr.`. See [Types and Structs](Types-and-Structs) and [Example-types](Example-types).
+Since **v0.6.0**, `cnino liste` arrays also accept struct element types (`cnino liste swarm vasru 3 .entity.`), are backed by a real compile-time arena pointer, and support resizing via `gasnu .grow(d) fi arr.`, `gasnu .resize(n) fi arr.`, `gasnu .reserve(n) fi arr.`, `gasnu .extend(other) fi arr.` (or `do .extend(other) to arr.` — matching element types enforced), `gasnu .len() fi arr.`, `gasnu .cap() fi arr.`, and `gasnu .ptr() fi arr.`. See [Types and Structs](Types-and-Structs) and [Example-types](Example-types).
 
 ## Lists (`cnino porsi`)
 

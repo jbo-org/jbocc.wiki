@@ -41,13 +41,13 @@ Every language file conforms to Draft 2020-12 JSON Schema with required properti
 | `xruti` | `return` |
 | `du` / `jalge` | `is` / `returns` |
 | `ganai` / `gi` | `if` / `then` |
-| `cabna` / `ro` / `rapli` | `while` / `for` / `loop` |
+| `cabna` / `ro` / `vi` / `rapli` | `while` / `for` / `in` / `loop` |
 | `stura` / `pamei` | `struct` / `operator` |
 | `cnino` / `vasru` | `new` / `contains` |
 | `liste` / `porsi` / `mapti` | `array` / `list` / `map` |
 | `jmina` / `klani` | `append` / `len` |
 | `girzu` / `pilno` | `package` / `use` |
-| `pe` / `fi` / `sevzi` | `of` / `on` / `self` |
+| `pe` / `fi` / `sevzi` | `of` / `on` (also `to`) / `self` |
 | `namcu` / `jetnu` / `lerfu` / `noda` | `num` / `bool` / `str` / `nothing` (`void`) |
 | `tu'e` / `tu'u` | `begin` / `finish` |
 | `cusku` | `print` (also `say`) |

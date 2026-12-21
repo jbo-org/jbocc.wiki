@@ -57,6 +57,19 @@ sum.
 - `<init>` may be an assignment (`i = 1`) or a bare iterator name (`i`, initialized to `0` if undefined or keeping its existing value).
 - `<init>`, `<condition>`, and `<step>` must all be non-empty.
 
+### For-Each Loops (`for ... in`)
+
+Iterate directly over an array inside a function body using `vi` (`in` in `-il en`):
+
+```text
+for .current .tree in .forest do
+    .cut .planks is .cut .tree(.current .tree).
+    do .extend(.cut .planks) to .planks.
+end for.
+```
+
+Lojban form: `ro .elem vi .arr gasnu ... fanmo ro.`.
+
 ## Do-While Loops (`do-while`)
 
 See [Example-do-while](Example-do-while).
