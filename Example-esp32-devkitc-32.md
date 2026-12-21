@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`esp32-devkitc-32.jbo`)
 
-```text
+```jbo
 # ESP32-DevKitC-32 — DevKitC-32 30-pin terminal shield GPIO 16/17 alternating
 a = 16.
 b = 17.

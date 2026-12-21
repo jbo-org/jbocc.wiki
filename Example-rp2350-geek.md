@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`rp2350-geek.jbo`)
 
-```text
+```jbo
 # Waveshare RP2350 GEEK — RP2350 GEEK 1.14" LCD backlight GPIO 25 pulse
 bl = 25.
 .gpio .output(bl).

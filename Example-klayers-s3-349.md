@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`klayers-s3-349.jbo`)
 
-```text
+```jbo
 # KLAYERS S3 3.49" IPS — S3 172x640 IPS touchscreen display init(4) & clear
 .display .spi(10, 11, 12, 13, 14).
 .display .init(4).

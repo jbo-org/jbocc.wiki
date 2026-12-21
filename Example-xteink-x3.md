@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`xteink-x3.jbo`)
 
-```text
+```jbo
 # XTEINK X3 eBook Reader — XTEINK X3 ESP32-C3 SPI e-paper clear demo
 .display .spi(4, 5, 6, 7, 10).
 .display .init(3).

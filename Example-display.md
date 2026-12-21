@@ -26,7 +26,7 @@ See the [ESP32 hardware reference](Language-Specification).
 
 ## Source (`display.jbo`)
 
-```text
+```jbo
 # Standard ESP32-C6 SPI ST7789 (240x240) display example.
 # For SSD1306 (128x64 I2C OLED), use .display .i2c(sda, scl). and .display .init(0).
 # For ILI9341 (240x320 SPI TFT), use .display .init(2).

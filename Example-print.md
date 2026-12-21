@@ -87,7 +87,7 @@ Open UART0 at 115200 baud, 8N1, and reset the board. The expected line after the
 
 ## Source (`print.jbo`)
 
-```text
+```jbo
 mi cusku lu mi citka ti li'u
 ```
 

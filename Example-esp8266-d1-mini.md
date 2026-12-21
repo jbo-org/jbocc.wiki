@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`esp8266-d1-mini.jbo`)
 
-```text
+```jbo
 # D1 Mini ESP8266 Type-C — D1 Mini Type-C D4/D2 dual-pin toggle
 led = 2.
 d2 = 4.

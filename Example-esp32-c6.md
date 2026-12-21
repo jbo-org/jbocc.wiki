@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`esp32-c6.jbo`)
 
-```text
+```jbo
 # ESP32-C6 — ESP32-C6 ST7789 240x240 display demo
 .display .spi(18, 19, 20, 21, 22).
 .display .init(1).

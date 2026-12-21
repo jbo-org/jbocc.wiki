@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`windows-arm64.jbo`)
 
-```text
+```jbo
 # Windows ARM64 — Win64 ARM64 PE/COFF host check
 mi cusku lu windows arm sixty four pe li'u.
 64 * 64.

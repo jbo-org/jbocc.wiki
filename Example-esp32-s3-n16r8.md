@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`esp32-s3-n16r8.jbo`)
 
-```text
+```jbo
 # ESP32-S3-N16R8 — S3-N16R8 external antenna switch + OV3660 16-bit SCCB capture
 .antenna .mode(3, 1).
 .cam .sensor(3660).

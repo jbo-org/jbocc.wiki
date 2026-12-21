@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`esp8266-nodemcu.jbo`)
 
-```text
+```jbo
 # Hosyond ESP8266 NodeMCU ESP-12E — NodeMCU CP2102 ESP-12E D4 (GPIO 2) heartbeat
 d4 = 2.
 .gpio .output(d4).

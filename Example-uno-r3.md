@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`uno-r3.jbo`)
 
-```text
+```jbo
 # Arduino UNO R3 — ATmega328P onboard D13 LED blink
 d13 = 13.
 .gpio .output(d13).

@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`linux-sparc64.jbo`)
 
-```text
+```jbo
 # Linux SPARC64 — SPARC V9 64-bit hosted puts check
 mi cusku lu linux sparc sixty four elf li'u.
 9.

@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`thinknode-m2.jbo`)
 
-```text
+```jbo
 # ThinkNode M2 LoRa — ThinkNode M2 SX1262 915 MHz LoRa init + I2C OLED
 .lora .spi(9, 10, 11, 8, 12, 13, 14).
 .lora .init(915).

@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`klayers-p4-eth.jbo`)
 
-```text
+```jbo
 # KLAYERS ESP32-P4 Ethernet — KLAYERS P4 100 Mbps RJ45 status GPIO 32 blink
 eth_led = 32.
 .gpio .output(eth_led).

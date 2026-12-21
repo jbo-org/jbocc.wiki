@@ -27,7 +27,7 @@ Expected output:
 
 ## Source (`package.jbo`)
 
-```text
+```jbo
 girzu .my .cool .shit.
 
 stura .apple

@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`rpi-armv6.jbo`)
 
-```text
+```jbo
 # Raspberry Pi ARMv6 — Pi 1 / Zero / Zero W ARMv6 32-bit Linux check
 mi cusku lu raspberry pi zero arm six li'u.
 40.

@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`esp32-2432s028r.jbo`)
 
-```text
+```jbo
 # ESP32-2432S028R (CYD) — Cheap Yellow Display 2.8" ILI9341 backlight GPIO 21 + RGB red GPIO 4
 bl = 21.
 red = 4.

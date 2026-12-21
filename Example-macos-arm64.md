@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`macos-arm64.jbo`)
 
-```text
+```jbo
 # macOS Apple Silicon ARM64 — Mach-O Apple Silicon ARM64 host check with page math
 mi cusku lu macos apple silicon arm li'u.
 16384.

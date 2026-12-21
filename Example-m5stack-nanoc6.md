@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`m5stack-nanoc6.jbo`)
 
-```text
+```jbo
 # M5Stack NanoC6 — NanoC6 blue LED (GPIO 7) + IR TX (GPIO 3) demo
 blue = 7.
 ir = 3.

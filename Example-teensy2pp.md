@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`teensy2pp.jbo`)
 
-```text
+```jbo
 # Teensy 2.0++ — AT90USB1286 onboard D6 LED blink
 led = 6.
 .gpio .output(led).

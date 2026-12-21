@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`xiao-samd21.jbo`)
 
-```text
+```jbo
 # Seeed XIAO SAMD21 — ATSAMD21G18A Cortex-M0+ pin 10 blink
 led = 10.
 .gpio .output(led).

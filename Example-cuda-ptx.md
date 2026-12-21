@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`cuda-ptx.jbo`)
 
-```text
+```jbo
 # NVIDIA CUDA PTX — PTX 7.0 sm_50 kernel emitting global byte array via vprintf
 mi cusku lu cuda ptx kernel vprintf demo li'u.
 32 * 32.

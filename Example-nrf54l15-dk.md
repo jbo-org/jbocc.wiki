@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`nrf54l15-dk.jbo`)
 
-```text
+```jbo
 # Nordic nRF54L15-DK — nRF54L15 Cortex-M33 @ 128 MHz P1.10 LED blink
 led = 10.
 .gpio .output(led).

@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`esp32-s3-n8r8.jbo`)
 
-```text
+```jbo
 # ESP32-S3-N8R8 — S3 DevKitC-1 N8R8 onboard RGB/LED GPIO 48 pulse
 led = 48.
 .gpio .output(led).

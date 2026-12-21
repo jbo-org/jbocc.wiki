@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`rpi-armv7.jbo`)
 
-```text
+```jbo
 # Raspberry Pi ARMv7 — Pi 2 / 3 / 4 / Zero 2 W ARMv7 32-bit Linux check
 mi cusku lu raspberry pi arm seven linux li'u.
 40.

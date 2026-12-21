@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`esp32-p4-nano.jbo`)
 
-```text
+```jbo
 # ESP32-P4-NANO — ESP32-P4-NANO 32MB PSRAM GPIO 26 status pulse
 led = 26.
 .gpio .output(led).

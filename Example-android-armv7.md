@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`android-armv7.jbo`)
 
-```text
+```jbo
 # Android ARMv7 (armeabi-v7a) — Android NDK armeabi-v7a ELF host check
 mi cusku lu android arm seven ndk abi li'u.
 32.

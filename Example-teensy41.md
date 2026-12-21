@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`teensy41.jbo`)
 
-```text
+```jbo
 # Teensy 4.1 — i.MX RT1062 @ 600 MHz pin 13 onboard LED blink
 led = 13.
 .gpio .output(led).

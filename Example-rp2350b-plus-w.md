@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`rp2350b-plus-w.jbo`)
 
-```text
+```jbo
 # Waveshare RP2350B-Plus-W — RP2350B-Plus-W Wi-Fi/BT GPIO 25 blink
 led = 25.
 .gpio .output(led).

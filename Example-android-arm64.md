@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`android-arm64.jbo`)
 
-```text
+```jbo
 # Android ARM64 (arm64-v8a) — Android NDK arm64-v8a ELF host check
 mi cusku lu android arm sixty four ndk li'u.
 64.

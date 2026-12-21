@@ -55,7 +55,7 @@ Up to 64 scopes can nest. See [Lexical fact scopes](Language-Specification).
 
 ## Source (`scope.jbo`)
 
-```text
+```jbo
 mi citka ti
 tu'e
     mi citka ta

@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`nano-esp32.jbo`)
 
-```text
+```jbo
 # Arduino Nano ESP32 — Nano ESP32 [ABX00083] onboard LED GPIO 48 blink
 led = 48.
 .gpio .output(led).

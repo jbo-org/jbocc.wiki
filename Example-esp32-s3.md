@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`esp32-s3.jbo`)
 
-```text
+```jbo
 # ESP32-S3 — ESP32-S3 OV2640 camera capture (LCD_CAM + GDMA)
 .cam .sccb(4, 5).
 .cam .sync(15, 13, 6, 7).

@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`an54lq-db-15.jbo`)
 
-```text
+```jbo
 # Raytac AN54LQ-DB-15 — nRF54L15 chip-antenna demo board P1.09 blink
 led = 9.
 .gpio .output(led).

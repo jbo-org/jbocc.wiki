@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`linux-riscv.jbo`)
 
-```text
+```jbo
 # Linux RISC-V 64 (RV64GC) — Static RV64GC LP64D syscall check
 mi cusku lu linux riscv sixty four rvgc li'u.
 64 * 4.

@@ -34,7 +34,7 @@ See the [examples index](Examples) and the [language reference](Language-Specifi
 
 ## Source (`t-radar.jbo`)
 
-```text
+```jbo
 # LILYGO T-Radar V1.0 (Acconeer A121 PCR) SPI enable & CS check
 # Default pinout for esp32-devkitc-32 (ESP32-WROOM-32 VSPI): CS=5, CLK=18, MOSI=23, MISO=19, ENABLE=16
 cs = 5.

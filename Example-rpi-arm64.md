@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`rpi-arm64.jbo`)
 
-```text
+```jbo
 # Raspberry Pi ARM64 — Pi 3 / 4 / 5 / CM4 / CM5 AArch64 + CAN-Bus(FD) HAT check
 mi cusku lu raspberry pi arm sixty four li'u.
 40.

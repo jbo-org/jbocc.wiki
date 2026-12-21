@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`rak4631.jbo`)
 
-```text
+```jbo
 # RAKwireless RAK4631 — nRF52840 + SX1262 915 MHz LoRa init & TX
 .lora .spi(43, 44, 45, 42, 38, 46, 47).
 .lora .init(915).

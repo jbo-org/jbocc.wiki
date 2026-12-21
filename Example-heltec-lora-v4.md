@@ -29,7 +29,7 @@ See the [hardware reference](Language-Specification).
 
 ## Source (`heltec-lora-v4.jbo`)
 
-```text
+```jbo
 # Heltec ESP32 LoRa V4 (ESP32-S3 + SX1262 915 MHz + 0.96" OLED).
 # Enables external RF antenna switch (GPIO 2), initializes SX1262 LoRa
 # at 915 MHz, initializes the onboard SSD1306/SSD1315 I2C OLED, and

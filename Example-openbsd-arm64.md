@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`openbsd-arm64.jbo`)
 
-```text
+```jbo
 # OpenBSD ARM64 — OpenBSD ELF AArch64 hosted puts check
 mi cusku lu openbsd arm sixty four elf li'u.
 64.

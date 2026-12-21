@@ -22,7 +22,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`for.jbo`)
 
-```text
+```jbo
 # Compile-time for loop using Lojban ro (for), gasnu (do), fanmo ro (end for).
 sum = 0.
 

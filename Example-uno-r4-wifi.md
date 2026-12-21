@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`uno-r4-wifi.jbo`)
 
-```text
+```jbo
 # Arduino UNO R4 WiFi — RA4M1 12x8 LED matrix corner frame
 .matrix .clear().
 .matrix .set(0, 0, 1).

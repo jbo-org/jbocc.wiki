@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`an54lq-uat.jbo`)
 
-```text
+```jbo
 # Raytac AN54LQ-UAT — nRF54L15 BLE 6.0 u.FL AT module P1.07 pulse
 led = 7.
 .gpio .output(led).

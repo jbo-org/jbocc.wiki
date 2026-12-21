@@ -46,7 +46,7 @@ All expressions are evaluated at compile time using C double precision (signed 3
 
 ## Source (`math.jbo`)
 
-```text
+```jbo
 # Arithmetic is evaluated before code generation.
 x = 2
 x **= 3

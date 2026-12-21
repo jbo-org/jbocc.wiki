@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`esp32-c5.jbo`)
 
-```text
+```jbo
 # ESP32-C5 — ESP32-C5 dual-band 2.4/5 GHz Wi-Fi 6 GPIO 6 blink
 led = 6.
 .gpio .output(led).

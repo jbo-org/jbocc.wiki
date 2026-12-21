@@ -40,7 +40,7 @@ Queries only see earlier assertions in the same run. Unmatched queries print `un
 
 ## Source (`example.jbo`)
 
-```text
+```jbo
 mi prami do    # I love you
 xu mi prami do # Do I love you?
 ma prami do    # Who loves you?

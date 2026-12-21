@@ -28,7 +28,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`array.jbo`)
 
-```text
+```jbo
 # Homogeneous arrays using Lojban cnino (new), liste (array), vasru (contains), klani (length).
 # Types: lerfu (string), namcu (number), jetnu (boolean).
 

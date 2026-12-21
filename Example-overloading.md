@@ -33,7 +33,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`overloading.jbo`)
 
-```text
+```jbo
 # Formal fixed bit-sized numeric types and operator overloading (pamei).
 
 # Fixed bit-sized typed variables

@@ -20,7 +20,7 @@ Supports nesting (up to 16 levels), `ganai ... gi ... fanmo ganai` inside loop b
 
 ## Source (`while.jbo`)
 
-```text
+```jbo
 # Compile-time while loop using Lojban cabna (while), gasnu (do), fanmo cabna (end while).
 i = 1.
 sum = 0.

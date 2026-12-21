@@ -16,7 +16,7 @@ Supports nesting up to 64 levels, all math/Boolean expressions as conditions, an
 
 ## Source (`if.jbo`)
 
-```text
+```jbo
 # Compile-time conditionals using Lojban ganai (if), gi (then), fanmo ganai (end if).
 x = 10.
 

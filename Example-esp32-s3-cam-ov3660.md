@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`esp32-s3-cam-ov3660.jbo`)
 
-```text
+```jbo
 # Waveshare ESP32-S3-CAM-OV3660 — S3-CAM OV3660 16-bit SCCB capture demo
 .cam .sensor(3660).
 .cam .sccb(4, 5).

@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`m5sticks3.jbo`)
 
-```text
+```jbo
 # M5Stack M5StickS3 — M5StickS3 mini IoT status LED GPIO 10 pulse
 led = 10.
 .gpio .output(led).

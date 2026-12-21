@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`linux-x64.jbo`)
 
-```text
+```jbo
 # Linux x86-64 — Bare-metal static Linux x86-64 syscall check
 mi cusku lu linux sixty four static syscall li'u.
 1 + 60.

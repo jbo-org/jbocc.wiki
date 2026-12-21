@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`xiao-mg24.jbo`)
 
-```text
+```jbo
 # Seeed XIAO MG24 — EFR32MG24 Cortex-M33 LED pin 0 blink
 led = 0.
 .gpio .output(led).

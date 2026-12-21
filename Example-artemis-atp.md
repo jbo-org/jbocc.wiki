@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`artemis-atp.jbo`)
 
-```text
+```jbo
 # SparkFun Artemis ATP — Apollo3 Cortex-M4F pin 47 LED pulse
 led = 47.
 .gpio .output(led).

@@ -19,7 +19,7 @@ See the [hardware reference](Language-Specification).
 
 ## Source (`sdr-ad9363.jbo`)
 
-```text
+```jbo
 # 7010 AD9363 SDR Board (Xilinx XC7Z010CLG400 + AD9363ABCZ).
 # Initialize AD9363 transceiver to 2400 MHz and write a sample register.
 

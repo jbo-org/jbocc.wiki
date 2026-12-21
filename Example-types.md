@@ -21,7 +21,7 @@ jbocc --run types.jbo
 
 ## Source (`types.jbo`)
 
-```text
+```jbo
 # v0.6.0: Numeric-only primitives, arena-backed .lerfu string struct,
 # and incremental/bulk resizing methods on sized types.
 

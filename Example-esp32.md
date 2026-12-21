@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`esp32.jbo`)
 
-```text
+```jbo
 # ESP32-WROOM-32 — ESP32-WROOM-32 GPIO 2 onboard LED blink
 led = 2.
 .gpio .output(led).

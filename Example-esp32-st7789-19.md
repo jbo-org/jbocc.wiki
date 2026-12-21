@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`esp32-st7789-19.jbo`)
 
-```text
+```jbo
 # ESP32 16MB + 1.9" ST7789 — ESP32 1.9-inch ST7789 170x320 backlight pulse on GPIO 32
 bl = 32.
 .gpio .output(bl).

@@ -42,7 +42,7 @@ Asserting `mi nelci pendo do` does not assert `mi pendo do`, and asserting `do n
 
 ## Source (`natural.jbo`)
 
-```text
+```jbo
 mi prami do .i xu do se prami mi
 mi nelci pendo do .i xu mi nelci pendo do .i xu mi pendo do
 mi citka be ti be'o .i xu mi citka ti

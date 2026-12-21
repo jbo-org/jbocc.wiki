@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`netbsd-arm64.jbo`)
 
-```text
+```jbo
 # NetBSD ARM64 — NetBSD ELF AArch64 hosted puts check
 mi cusku lu netbsd arm sixty four elf li'u.
 64.

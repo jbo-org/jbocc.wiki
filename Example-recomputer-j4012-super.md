@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`recomputer-j4012-super.jbo`)
 
-```text
+```jbo
 # reComputer J4012 Super — Jetson Orin NX 16GB, 157 TOPS MAXN 40W check
 mi cusku lu recomputer orin nx super maxn li'u.
 157.

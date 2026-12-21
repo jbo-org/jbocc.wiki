@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`linkstar-h68k-v2.jbo`)
 
-```text
+```jbo
 # LinkStar-H68K V2 — RK3568 4-core A55, 2.5GbE, 4GB RAM, 32GB eMMC check
 mi cusku lu linkstar rk router openwrt armbian li'u.
 4 * 1024.

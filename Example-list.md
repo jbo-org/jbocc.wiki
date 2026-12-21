@@ -26,7 +26,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`list.jbo`)
 
-```text
+```jbo
 # Heterogeneous dynamic list using Lojban cnino (new), porsi (list), jmina (append), klani (length).
 cnino porsi foo.
 

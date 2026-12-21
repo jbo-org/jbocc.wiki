@@ -27,7 +27,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`struct.jbo`)
 
-```text
+```jbo
 # Structs with zero, one, or multiple templates (vasru) and full operator overloading (pamei).
 
 # No template structs

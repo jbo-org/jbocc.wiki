@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`linux-arm64.jbo`)
 
-```text
+```jbo
 # Linux ARM64 — AArch64 ELF host ABI check with 64-bit register math
 mi cusku lu linux arm sixty four elf li'u.
 2 ** 39.

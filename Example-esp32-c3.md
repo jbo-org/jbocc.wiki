@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`esp32-c3.jbo`)
 
-```text
+```jbo
 # ESP32-C3 — ESP32-C3 RV32IMC GPIO 3 blink
 led = 3.
 .gpio .output(led).

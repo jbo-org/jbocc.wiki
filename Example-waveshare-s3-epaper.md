@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`waveshare-s3-epaper.jbo`)
 
-```text
+```jbo
 # Waveshare S3 1.69" E6 e-Paper — S3 Spectra 6 full-color e-paper init(3) & clear
 .display .spi(10, 11, 12, 13, 14).
 .display .init(3).

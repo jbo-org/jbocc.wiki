@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`nucleo-l010rb.jbo`)
 
-```text
+```jbo
 # ST NUCLEO-L010RB — STM32L010RB Nucleo-64 LD2 (PA5) blink
 ld2 = 5.
 .gpio .output(ld2).

@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`linux-ppc64le.jbo`)
 
-```text
+```jbo
 # Linux PowerPC64 LE — PowerPC64 LE ELFv2 TOC-relative puts check
 mi cusku lu linux powerpc sixty four le li'u.
 64 * 2.

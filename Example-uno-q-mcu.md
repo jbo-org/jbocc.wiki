@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`uno-q-mcu.jbo`)
 
-```text
+```jbo
 # Arduino UNO Q MCU — STM32U585 PA5 status LED blink
 pa5 = 5.
 .gpio .output(pa5).

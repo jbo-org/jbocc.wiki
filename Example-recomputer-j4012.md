@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`recomputer-j4012.jbo`)
 
-```text
+```jbo
 # reComputer J4012 Classic — Jetson Orin NX 16GB, 100 TOPS JetPack 5.x check
 mi cusku lu recomputer orin nx classic tops li'u.
 100.

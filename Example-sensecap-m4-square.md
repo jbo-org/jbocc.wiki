@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`sensecap-m4-square.jbo`)
 
-```text
+```jbo
 # SenseCAP M4 Square — LoRaWAN x86-64 edge gateway EU/US channel math
 mi cusku lu sensecap square lorawan gateway li'u.
 915.

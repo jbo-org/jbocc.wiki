@@ -21,7 +21,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`do-while.jbo`)
 
-```text
+```jbo
 # Compile-time do-while loop using Lojban gasnu (do), cabna (while), fanmo gasnu (end do).
 i = 1.
 

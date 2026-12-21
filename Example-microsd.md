@@ -34,7 +34,7 @@ See the [examples index](Examples) and the [language reference](Language-Specifi
 
 ## Source (`microsd.jbo`)
 
-```text
+```jbo
 # Adafruit MicroSD Card Breakout Board+ [ADA254] SPI CS / bus wiring check
 # Default pinout for esp32-d1-mini (ESP32-WROOM-32 VSPI): CS=5, CLK=18, MOSI/DI=23, MISO/DO=19
 cs = 5.

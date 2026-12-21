@@ -20,7 +20,7 @@ Hello, world!
 
 ## Source (`english.jbo`)
 
-```text
+```jbo
 function .main() returns void does
 print "Hello, world!".
 return nothing.

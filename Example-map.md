@@ -26,7 +26,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`map.jbo`)
 
-```text
+```jbo
 # Heterogeneous map using Lojban cnino (new), mapti (map), klani (size).
 # Both keys and values can be any type: string, number, or boolean.
 cnino mapti foo.

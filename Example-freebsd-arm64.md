@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`freebsd-arm64.jbo`)
 
-```text
+```jbo
 # FreeBSD ARM64 — FreeBSD ELF AArch64 hosted puts check
 mi cusku lu freebsd arm sixty four elf li'u.
 64.

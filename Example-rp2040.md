@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`rp2040.jbo`)
 
-```text
+```jbo
 # RP2040 / Raspberry Pi Pico — Pico onboard LED (GPIO 25) blink
 led = 25.
 .gpio .output(led).

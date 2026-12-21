@@ -41,7 +41,7 @@ Each segment of a function name starts with a dot and is case insensitive. Defin
 
 ## Source (`functions.jbo`)
 
-```text
+```jbo
 fancu .square(x) namcu gasnu
     xruti x ** 2.
 fanmo fancu.

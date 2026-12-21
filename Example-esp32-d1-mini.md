@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`esp32-d1-mini.jbo`)
 
-```text
+```jbo
 # Type-C D1 Mini ESP32 — D1 Mini ESP32 GPIO 2 fast pulse
 led = 2.
 .gpio .output(led).

@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`esp8266.jbo`)
 
-```text
+```jbo
 # Freenove ESP8266 — ESP8266 onboard LED (GPIO 2) blink @ 160 MHz
 led = 2.
 .gpio .output(led).

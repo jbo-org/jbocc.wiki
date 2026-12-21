@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`netbsd-x64.jbo`)
 
-```text
+```jbo
 # NetBSD x86-64 — NetBSD ELF x86-64 hosted puts check
 mi cusku lu netbsd sixty four elf puts li'u.
 64.

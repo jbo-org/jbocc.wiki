@@ -35,7 +35,7 @@ In `test` expressions, an absent fact evaluates to `false` (unlike `xu` queries,
 
 ## Source (`logic.jbo`)
 
-```text
+```jbo
 mi prami do
 test je (mi prami do) (na (do prami mi))
 test ja false (mi prami do)

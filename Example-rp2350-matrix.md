@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`rp2350-matrix.jbo`)
 
-```text
+```jbo
 # RP2350 Matrix — RP2350 8x8 RGB Matrix Dout pin (GPIO 25) pulse
 dout = 25.
 .gpio .output(dout).

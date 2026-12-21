@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`microbit-wukong.jbo`)
 
-```text
+```jbo
 # micro:bit Wukong — Wukong servo S0 sweep + motor M1 drive
 .servo .set(0, 90).
 .motor .set(1, 50).

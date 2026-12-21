@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`esp32-c6-watch.jbo`)
 
-```text
+```jbo
 # ESP32-C6 2.06" AMOLED Watch — C6 410x502 AMOLED watch ST7789/display test rect
 .display .spi(18, 19, 20, 21, 22).
 .display .init(1).

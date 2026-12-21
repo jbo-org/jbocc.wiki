@@ -78,7 +78,7 @@ The ESP32-C3 firmware has been verified in Espressif QEMU by tracing alternating
 
 ## Source (`blink.jbo`)
 
-```text
+```jbo
 # Active-high external LED on GPIO3. Delay values are milliseconds.
 fancu .blink .led(pin, ms) noda gasnu
     .gpio .high(pin).

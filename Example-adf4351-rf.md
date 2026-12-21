@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`adf4351-rf.jbo`)
 
-```text
+```jbo
 # ADF4351 RF Signal Generator — STM32 + ADF4351 3-wire SPI LE/CLK/DAT pulse
 le = 4.
 clk = 5.

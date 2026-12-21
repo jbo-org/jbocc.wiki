@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`freebsd-x64.jbo`)
 
-```text
+```jbo
 # FreeBSD x86-64 — FreeBSD ELF x86-64 hosted puts check
 mi cusku lu freebsd sixty four elf puts li'u.
 64.

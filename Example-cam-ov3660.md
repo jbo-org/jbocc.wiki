@@ -17,7 +17,7 @@ Edit `ant_sw` and camera pin variables in [cam-ov3660.jbo](#source-camov3660jbo)
 
 ## Source (`cam-ov3660.jbo`)
 
-```text
+```jbo
 # ESP32-S3-N16R8 CAM with OV3660 sensor and external antenna switch.
 # 16MB Flash, 8MB Octal PSRAM. Pins are configurable for your board.
 

@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`uno-q-mpu.jbo`)
 
-```text
+```jbo
 # Arduino UNO Q MPU — Qualcomm QRB2210 Debian ARM64 MPU + Modulino Qwiic note
 mi cusku lu arduino uno q linux mpu li'u.
 4 * 1024.

@@ -73,7 +73,7 @@ Open UART0 at 115200 baud, 8N1, and reset the board. After the ROM boot log, the
 
 ## Source (`cam.jbo`)
 
-```text
+```jbo
 # ESP32-S3 OV2640 camera capture (QQVGA 160x120 grayscale PGM over UART0).
 # Edit the pin variables below for your board (no hardcoded board pinout).
 # Shown: Freenove ESP32-S3-WROOM CAM / ESP32-S3-EYE.

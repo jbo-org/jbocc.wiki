@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`android-x86.jbo`)
 
-```text
+```jbo
 # Android x86 (i686) — Android NDK 32-bit x86 cdecl ELF check
 mi cusku lu android thirty two x ndk li'u.
 32.

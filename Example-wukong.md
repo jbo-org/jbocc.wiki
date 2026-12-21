@@ -19,7 +19,7 @@ See the [hardware reference](Language-Specification).
 
 ## Source (`wukong.jbo`)
 
-```text
+```jbo
 # ELECFREAKS micro:bit Wukong Expansion Board demo.
 # Drives servo S0 to 90 deg, S1 to 45 deg, motor M1 forward at 60%, M2 reverse at -40%.
 

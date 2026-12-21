@@ -28,7 +28,7 @@ false
 
 ## Source (`methods.jbo`)
 
-```text
+```jbo
 stura .tree
     wood: f64.
 fanmo stura.

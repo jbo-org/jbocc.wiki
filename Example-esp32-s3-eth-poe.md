@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`esp32-s3-eth-poe.jbo`)
 
-```text
+```jbo
 # ESP32-S3 Ethernet PoE — S3 PoE camera + RJ45 capture demo
 .cam .sccb(4, 5).
 .cam .sync(15, 13, 6, 7).

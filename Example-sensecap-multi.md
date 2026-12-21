@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`sensecap-multi.jbo`)
 
-```text
+```jbo
 # SenseCAP Multi — ARM64 PoE multi-server LoRaWAN gateway check
 mi cusku lu sensecap multi poe lorawan gateway li'u.
 868.

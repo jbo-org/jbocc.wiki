@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`waveshare-s3-watch.jbo`)
 
-```text
+```jbo
 # Waveshare S3 2.06" Watch — S3R8 32MB Flash watch GPIO 21 haptic/LED pulse
 led = 21.
 .gpio .output(led).

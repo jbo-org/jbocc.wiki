@@ -13,7 +13,7 @@ See the [examples index](Examples) and [language reference](Language-Specificati
 
 ## Source (`android-x64.jbo`)
 
-```text
+```jbo
 # Android x86_64 — Android NDK x86_64 emulator/device check
 mi cusku lu android x sixty four ndk li'u.
 64.
