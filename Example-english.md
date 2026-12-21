@@ -2,7 +2,7 @@
 
 # English Input Language (`-il en`)
 
-Demonstrates selecting an alternate input token language with `-il` / `--input-language` using the formal JSON Schema ([schema/language.schema.json](../../schema/language.schema.json)) and built-in/external English token table ([lang/en.json](../../lang/en.json)).
+Demonstrates selecting an alternate input token language with `-il` / `--input-language` using the formal JSON Schema ([schema/language.schema.json](https://github.com/SamSoupSauce/jbocc/blob/main/schema/language.schema.json)) and built-in/external English token table ([lang/en.json](https://github.com/SamSoupSauce/jbocc/blob/main/lang/en.json)).
 
 ## Run
 
