@@ -42,19 +42,19 @@ Each segment of a function name starts with a dot and is case insensitive. Defin
 ## Source (`functions.jbo`)
 
 ```jbo
-fancu .square(x) namcu gasnu
-    xruti x ** 2.
-fanmo fancu.
+fancu .square(.x du namcu) jalge namcu gasnu
+    xruti .x ** 2.
+fanmo fancu
 
-fancu .area .of .rectangle(width, height) namcu gasnu
-    xruti width * height.
-fanmo fancu.
+fancu .area .of .rectangle(.width du namcu, .height du namcu) jalge namcu gasnu
+    xruti .width * .height.
+fanmo fancu
 
-fancu .sum .of .squares(a, b) namcu gasnu
-    first = .square(a).
-    second = .square(b).
-    xruti first + second.
-fanmo fancu.
+fancu .sum .of .squares(.a du namcu, .b du namcu) jalge namcu gasnu
+    .first du .square(.a).
+    .second du .square(.b).
+    xruti .first + .second.
+fanmo fancu
 
 .area .of .rectangle(6, 7).
 .sum .of .squares(3, 4).
