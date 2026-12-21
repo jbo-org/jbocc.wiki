@@ -26,7 +26,7 @@ jbocc --run -il lang/en.json examples/english/english.jbo
 # Hello, world!
 ```
 
-> **v0.7.1:** Standalone `cusku` / `print` accepts **only** quoted strings (`"..."`, `lu ... li'u`) or `.lerfu` string variables. Bare unquoted words are rejected with a compile error rather than printed literally.
+> **v0.7.1:** Standalone `cusku` / `print` accepts **only** quoted strings (`"..."`, `lu ... li'u`) or `.lerfu` string variables. Bare unquoted words are rejected with a compile error rather than printed literally. Bare expressions without an explicit `cusku` / `print` statement print only when the global **`EVAL`** flag is true (`--run`); compiling (`-S`, `-c`, `--wasm`, or linking) leaves `EVAL` false.
 
 ## How It Works
 
