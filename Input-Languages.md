@@ -48,6 +48,8 @@ Every language file conforms to Draft 2020-12 JSON Schema with required properti
 | `jmina` / `klani` | `append` / `len` |
 | `girzu` / `pilno` | `package` / `use` |
 | `pe` / `fi` / `sevzi` | `of` / `on` (also `to`) / `self` |
+| `sumji` / `vimcu` / `pilji` / `dilcu` / `tenfa` | `plus` / `minus` / `times` / `divided by` / `exponent` *(symbols `+`, `-`, `*`, `/`, `**` also accepted)* |
+| `sepi` / `e` | `expects` / `and` *(parentheses `(...)` and commas also accepted)* |
 | `namcu` / `jetnu` / `lerfu` / `noda` | `num` / `bool` / `str` / `nothing` (`void`) |
 | `tu'e` / `tu'u` | `begin` / `finish` |
 | `cusku` | `print` (also `say`) |
