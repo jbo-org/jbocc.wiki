@@ -26,6 +26,8 @@ jbocc --run -il lang/en.json examples/english/english.jbo
 # Hello, world!
 ```
 
+> **v0.7.1:** Standalone `cusku` / `print` accepts **only** quoted strings (`"..."`, `lu ... li'u`) or `.lerfu` string variables. Bare unquoted words are rejected with a compile error rather than printed literally.
+
 ## How It Works
 
 The token rewriter (`src/lang.c`) runs after comment stripping and lowercasing (while preserving case inside `"..."` string literals). It maps whole words outside `#` comments, quoted strings (`"..."`, `lu ... li'u`), and dotted identifiers (`.name`, `obj.field`) into canonical Lojban keywords before parsing. Every compiler mode (`--run`, `--emit`, `--wasm`, `-S`, `-c`, native link) and all 78 targets work identically.
