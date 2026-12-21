@@ -1,6 +1,6 @@
 # Examples Index
 
-Every example in `jbocc/examples/` has its own wiki page (**108** total).
+Every example in `jbocc/examples/` has its own wiki page (**110** total).
 
 ## Language & Feature Examples
 
@@ -26,6 +26,8 @@ Every example in `jbocc/examples/` has its own wiki page (**108** total).
 | [package](Example-package) | Package namespaces (`girzu`), global reset (`girzu .`), and imports (`pilno`) |
 | [types](Example-types) | v0.6.0 arena-backed `.lerfu` string struct, resizing methods, and first-class structs |
 | [english](Example-english) | Alternate input token language (`-il en` / `--input-language lang/en.json`) |
+| [events](Example-events) | Native typed events (`fasnu`/`event`, `ca`/`when`, `mrilu`/`emit`, `cpacu`/`receives`, `denpa`/`deferred`) |
+| [threads](Example-threads) | Unsafe native raw threads & alternating-bit bidirectional mailboxes (`kansa`/`thread`, `lanli`/`poll`, `tcidu`/`read`, `ciska`/`write`, `penmi`/`join`, `ganlo`/`close`) |
 
 ## Hardware & Peripheral Demos
 

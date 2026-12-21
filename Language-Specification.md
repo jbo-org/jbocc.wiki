@@ -81,3 +81,47 @@ Hardware operations (GPIO, delay, `rapli`, camera, display, LED matrix, RF, LoRa
 - [Hardware and Embedded Built-ins](Hardware-and-Embedded-Built-ins)
 - [Input Languages](Input-Languages)
 - [Targets and CLI Reference](Targets-and-CLI-Reference)
+
+## Verbal Syntax & Input Language (IL)
+
+All core syntax supports both canonical Lojban tokens and English (`-il en` / `--input-language en`). Symbol forms (`+`, `-`, `*`, `/`, `**`, `(...)`, `[...]`) remain accepted alongside verbal forms:
+
+| Feature | Lojban | English (`-il en`) |
+| --- | --- | --- |
+| Arithmetic | `sumji`, `vimcu`, `pilji`, `dilcu`, `tenfa` | `plus`, `minus`, `times`, `divided by`, `exponent` |
+| Parameters | `sepi .a du namcu e .b du namcu` | `expects .a is number and .b is number` |
+| Function call | `minde .fn be .a, .b fanmo minde` | `call .fn with .a, .b end call` |
+| Method call | `gasnu .m be .a fi obj` | `does .m with .a on obj` |
+| Array indexing | `cmima 2 pe .items` | `element 2 of .items` |
+| Address rebind / C `char*` | `judri .a du judri .b` / `judri .s du .c_fn()` | `address of .a is address of .b` / `address of .s is .c_fn()` |
+| Numbers | `no`..`so`, `pi`, `ni'u` (e.g. `pano`, `papixa`) | `zero`..`nineteen`, `twenty`..`ninety`, `point`, `minus` |
+
+## Strings
+
+- String literals in `cusku`/`print`, structs (`.lerfu`), and arrays require double quotation marks (`"..."`).
+- Quotation marks cannot be escaped inside strings (`\"` is rejected).
+- Legacy `mi cusku lu ... li'u` remains accepted for backwards compatibility.
+
+## Global Memory Pool, Real C Pointers & Recursive GC
+
+- Every allocation is backed by a real C heap pointer (`MemEntry` in `include/mempool.h`) registered in the per-type `TypeMemTable` inside `GlobalMemPool`.
+- Allocations are exact-fit and greedily shrink on `realloc`/`resize`, with no power-of-two doubling.
+- Tracking is unlimited by default (`max_bytes = 0`). Pass `-M <bytes>` / `--max-memory <bytes>` at runtime to enforce a hard byte cap (running greedy GC before failing).
+- Built-in methods: `gasnu .malloc be n fi .Type`, `gasnu .free fi inst`, `gasnu .gc`/`.clean fi .Type`, `gasnu .pool_live fi .Type`, `gasnu .addr fi inst`, `gasnu .refcount fi inst`.
+- Hidden `from_c` flag (set automatically for C-originated pointers such as `judri .s du .c_fn()`) and optional universal constructor argument `.garbage .collectible <bool>` (default `true`) exempt instances from automatic GC.
+
+## Native Event Handling (`JB-OCC-EVENT-001`)
+
+- Tokens: `fasnu` (`event`), `ca` (`when`), `mrilu` (`emit`), `cpacu` (`receives`), `denpa` (`deferred`).
+- Synchronous dispatch in registration order by default (snapshot-safe, max nested `emit` depth `16`).
+- Deferred FIFO queue (`denpa` / `deferred`): bounded (`64` host / `16` MCU), drop-newest error on overflow, retains `mempool` refcounts until drained via `mrilu .drain` / program end.
+- Local `ca`/`when` handlers expire automatically on `tu'e.`/`tu'u.` scope exit.
+- See [Example-events](Example-events).
+
+## Unsafe Raw Threads & Bidirectional Mailboxes (`JB-OCC-THREAD-002`)
+
+- Tokens: `kansa` (`thread`), `lanli` (`poll`), `tcidu` (`read`), `ciska` (`write`), `penmi` (`join`), `ganlo` (`close`).
+- **Unsafe**: payloads are raw `void*` values with no implicit copy, ownership transfer, or pointee synchronization.
+- Two directional single-slot alternating-bit mailboxes (4 explicit bits total) backed by exact-fit elastic FIFO queues; mailbox slots and consumed queue slots are explicitly zeroed before acknowledgment.
+- `NULL` (`0`) payloads are allowed; `poll` returns `bool`, `read` returns raw `void*` (`u64`).
+- See [Example-threads](Example-threads).
