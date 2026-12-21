@@ -13,10 +13,7 @@
 ## Example (`-il en`)
 
 ```text
-function main() void does
-print "Hello, world!"
-return nothing
-end function
+function .main() returns void does print "Hello, world!". return nothing. end function
 ```
 
 ```sh

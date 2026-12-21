@@ -21,9 +21,9 @@ Hello, world!
 ## Source (`english.jbo`)
 
 ```text
-function main() void does
-print "Hello, world!"
-return nothing
+function .main() returns void does
+print "Hello, world!".
+return nothing.
 end function
 ```
 
