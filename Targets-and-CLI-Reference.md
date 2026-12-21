@@ -21,6 +21,7 @@ Supply exactly one input (`FILE`, `-` for stdin, or `--eval STR`). With no input
 | `--emit` | Print the lowered instruction listing (rejects `test` directives). |
 | `-e`, `--english` | Translate supported quoted print statements into English. |
 | `-il LANG`, `--input-language LANG` | Select input token language: `jbo` (default), `en` (built-in), or a path to a `.json` token file. |
+| `--bind-c header.h [impl.c ...] -o prefix` | Parse a C header (via `libclang` when installed, or built-in prototype parser) into `prefix.jbo` wrapper and `prefix.a` static archive. |
 | `-h`, `--help` | Show usage. |
 
 At most one mode (`-c`, `-S`, `--run`, `--emit`, `--wasm`) may be chosen. `--target` and `-o` apply to native/embedded compilation only.
