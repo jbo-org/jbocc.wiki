@@ -11,7 +11,7 @@ Demonstrates the redesigned **v0.6.0** type system:
   - Bulk length: `.resize(new_len)` / `.zmadu(new_len)`
   - Bulk capacity: `.reserve(new_cap)`
   - Inspection: `.len()`, `.cap()`, `.ptr()`, and `.at(idx)` (on `.lerfu`)
-- **First-class structs** work as nested fields (`pos: .pos`, `name: .lerfu`), array elements (`cnino liste swarm vasru 3 .entity`), and function return types.
+- **First-class structs** work as nested fields (`ckaji .pos klesi du .pos.`, `ckaji .name klesi du .lerfu.`), array elements (`cnino liste swarm vasru 3 .entity`), and function return types.
 
 ## Run
 
@@ -51,13 +51,13 @@ gasnu .ptr fi nums > 0.
 
 # Structs as nested fields and arrays of structs
 stura .pos
-    x: f64.
-    y: f64.
+    ckaji .x klesi du f64.
+    ckaji .y klesi du f64.
 fanmo stura.
 
 stura .entity
-    pos: .pos.
-    name: .lerfu.
+    ckaji .pos klesi du .pos.
+    ckaji .name klesi du .lerfu.
 fanmo stura.
 
 cnino liste swarm vasru 3 .entity.

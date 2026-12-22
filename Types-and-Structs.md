@@ -38,7 +38,7 @@ Every sized type (`.lerfu` strings and `cnino liste` arrays) exposes bolted-on a
 | `.ptr()` | Getter | Returns real arena byte address (`u64`). |
 | `.at(idx)` | Getter (`.lerfu`) | Returns the `u8` byte at index `idx`. |
 
-Structs are first-class types in nested struct fields (`pos: .pos`, `name: .lerfu`), array element types (`cnino liste pts vasru 4 .point.`), and all `fancu` return types.
+Structs are first-class types in nested struct fields (`ckaji .pos klesi du .pos.`, `ckaji .name klesi du .lerfu.`), array element types (`cnino liste pts vasru 4 .point.`), and all `fancu` return types.
 
 - Typed variable declarations: `u8 b = 200.`
 - Assigning a boolean to a numeric type is a compile error (`type mismatch: cannot assign boolean to numeric type`).
@@ -51,14 +51,24 @@ Named structs use Lojban **`stura`** (*struct*) with the same multi-word dotted 
 
 ```text
 stura .pos
-    x: f64.
-    y: f64.
+    ckaji .x klesi du f64.
+    ckaji .y klesi du f64.
 fanmo stura.
 
 stura .named
-    label: .lerfu.
+    ckaji .label klesi du .lerfu.
 fanmo stura.
 ```
+
+### Explicit Field Declarations & Deferred Types *(RFC-012)*
+
+Legacy `<field>: <type>.` declarations are **hard-deprecated** (compile error). Every field uses `ckaji .<name>` (`field .<name>`) with attributes in any order:
+
+- **`klesi du <type>`** (`type is <type>`) — **required**. Accepts concrete types, `gunma(T1, T2)` (`union(T1, T2)`), or `fanta pe T1 ja T2` (`optional of T1 or T2`).
+- **`censa du <value>`** (`default is <value>`) — optional. Counts as initialization and permanently resolves deferred types at construction (e.g. `0 mei i32` / `0 as i32`).
+- **`binxo du <bool>`** (`mutable is <bool>`) — defaults to `true`. If `false` and no default is given, allows one initialization write then rejects all further writes.
+- **`facki du <bool>`** (`observable is <bool>`) — defaults to `true`. If `false`, blocks both external reads and external writes outside struct methods using `sevzi`/`self`.
+- **`.assigned.type`** introspection reports the unresolved union descriptor, `noda`/`nothing` for an unresolved optional, or the permanently locked concrete type.
 
 ### Template Composition (`vasru`)
 
@@ -66,11 +76,11 @@ Structs may include fields from **zero, one, or multiple** template structs via 
 
 ```text
 stura .point vasru .pos
-    z: f64.
+    ckaji .z klesi du f64.
 fanmo stura.
 
 stura .vec vasru .pos, .named
-    z: f64.
+    ckaji .z klesi du f64.
 fanmo stura.
 ```
 

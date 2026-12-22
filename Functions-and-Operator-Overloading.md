@@ -144,11 +144,11 @@ Attach methods to any struct or formal primitive type (`i8..i64`, `u8..u64`, `f3
 
 ```text
 stura .tree
-    wood: f64.
+    ckaji .wood klesi du f64.
 fanmo stura.
 
 stura .oak .tree vasru .tree
-    hardness: f64.
+    ckaji .hardness klesi du f64.
 fanmo stura.
 
 fancu .chop .wood(n) pe .tree f64 gasnu

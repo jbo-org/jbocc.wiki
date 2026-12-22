@@ -31,7 +31,7 @@ Expected output:
 girzu .my .cool .shit.
 
 stura .apple
-    weight: f64.
+    ckaji .weight klesi du f64.
 fanmo stura.
 
 fancu .double sepi x jalge f64 gasnu
@@ -41,7 +41,7 @@ fanmo fancu.
 girzu .my .cool.
 
 stura .mango
-    sweetness: f64.
+    ckaji .sweetness klesi du f64.
 fanmo stura.
 
 # Relative to current package .my .cool

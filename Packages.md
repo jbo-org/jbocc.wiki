@@ -27,7 +27,7 @@ Method names declared with `pe` are attached directly to their receiver type and
 ```text
 girzu .my .cool .shit.
 stura .apple
-    weight: f64.
+    ckaji .weight klesi du f64.
 fanmo stura.
 
 girzu .my .cool.
